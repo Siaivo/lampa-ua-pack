@@ -1,6 +1,23 @@
 {
  "no-think": [
   [
+   "The Golden Voyage of Sinbad",
+   "King Solomon's Mines",
+   "The Hundred-Foot Journey",
+   "Seven Years in Tibet",
+   "Fool's Gold",
+   "The Rundown",
+   "The Martian",
+   "Men in Black",
+   "Space Jam",
+   "Galaxy Quest",
+   "Zathura: A Space Adventure",
+   "Starman",
+   "The Last Starfighter",
+   "Race to Witch Mountain",
+   "George of the Jungle"
+  ],
+  [
    "The Emerald Forest",
    "Galaxy Quest",
    "Starman",
@@ -33,26 +50,26 @@
    "Shanghai Noon",
    "Fantastic Mr. Fox",
    "Monte Carlo"
-  ],
-  [
-   "The Goonies",
-   "Hudson Hawk",
-   "The Rundown",
-   "Sahara",
-   "The Boxtrolls",
-   "Stardust",
-   "The Secret Life of Walter Mitty",
-   "Hunt for the Wilderpeople",
-   "The Secret of Kells",
-   "The Way",
-   "The Peanut Butter Falcon",
-   "Song of the Sea",
-   "MirrorMask",
-   "Duma",
-   "Les Aventures extraordinaires d'Adèle Blanc-Sec"
   ]
  ],
  "blow-mind": [
+  [
+   "The Conversation",
+   "Mulholland Drive",
+   "Memento",
+   "The Game",
+   "Lost Highway",
+   "Caché",
+   "Being John Malkovich",
+   "Total Recall",
+   "Enemy",
+   "Professione: reporter",
+   "Safe",
+   "Le locataire",
+   "Los cronocrímenes",
+   "The Usual Suspects",
+   "Sleuth"
+  ],
   [
    "Possession",
    "Angel Heart",
@@ -86,26 +103,26 @@
    "Unknown",
    "Ex Machina",
    "The Gift"
-  ],
-  [
-   "Nueve reinas",
-   "Synecdoche, New York",
-   "The Sting",
-   "House of Games",
-   "Holy Motors",
-   "아가씨",
-   "Following",
-   "Spoorloos",
-   "The Spanish Prisoner",
-   "The Others",
-   "La migliore offerta",
-   "Birdman or (The Unexpected Virtue of Ignorance)",
-   "Croupier",
-   "Sanatorium pod Klepsydrą",
-   "Barton Fink"
   ]
  ],
  "cry": [
+  [
+   "Paris, Texas",
+   "Todo sobre mi madre",
+   "Höstsonaten",
+   "Nuovo Cinema Paradiso",
+   "Short Term 12",
+   "The Wrestler",
+   "Life as a House",
+   "Manchester by the Sea",
+   "About Schmidt",
+   "Mommy",
+   "Big Fish",
+   "The Elephant Man",
+   "The Straight Story",
+   "Mr. Holland's Opus",
+   "The Pursuit of Happyness"
+  ],
   [
    "An Cailín Ciúin",
    "Away from Her",
@@ -139,26 +156,26 @@
    "Captain Fantastic",
    "Simon Birch",
    "Beaches"
-  ],
-  [
-   "Supernova",
-   "ドライブ・マイ・カー",
-   "Amour",
-   "The Farewell",
-   "Minari",
-   "Scenes from a Marriage",
-   "Aftersun",
-   "誰も知らない",
-   "おくりびと",
-   "花樣年華",
-   "一一",
-   "My Life",
-   "Eternal Sunshine of the Spotless Mind",
-   "ワンダフルライフ",
-   "45 Years"
   ]
  ],
  "cozy-rain": [
+  [
+   "The Snowman",
+   "A Walk in the Woods",
+   "Paterson",
+   "Song of the Sea",
+   "The Big Year",
+   "The Gruffalo",
+   "Paddington",
+   "The Importance of Being Earnest",
+   "Father Brown",
+   "The Durrells",
+   "Best in Show",
+   "The Peanuts Movie",
+   "Gilmore Girls",
+   "Mrs. Harris Goes to Paris",
+   "Coffee and Cigarettes"
+  ],
   [
    "Paddington",
    "Postman Pat: The Movie",
@@ -192,22 +209,26 @@
    "The Importance of Being Earnest",
    "Happy-Go-Lucky",
    "The Durrells"
-  ],
-  [
-   "The Englishman Who Went Up a Hill But Came Down a Mountain",
-   "The Importance of Being Earnest",
-   "Le Fabuleux Destin d'Amélie Poulain",
-   "Gilmore Girls",
-   "Emma.",
-   "The Peanuts Movie",
-   "Ernest et Célestine",
-   "A Good Year",
-   "Coffee and Cigarettes",
-   "Happy-Go-Lucky",
-   "The Durrells"
   ]
  ],
  "adrenaline": [
+  [
+   "喋血雙雄",
+   "Léon",
+   "Man on Fire",
+   "辣手神探",
+   "Ransom",
+   "Collateral",
+   "Extraction",
+   "The Mechanic",
+   "Commando",
+   "Phone Booth",
+   "Speed",
+   "The Boondock Saints",
+   "To Live and Die in L.A.",
+   "U.S. Marshals",
+   "Wanted"
+  ],
   [
    "Southern Comfort",
    "Good Time",
@@ -241,26 +262,26 @@
    "Baby Driver",
    "To Live and Die in L.A.",
    "Against the Ice"
-  ],
-  [
-   "Mission: Impossible - Fallout",
-   "The Bourne Ultimatum",
-   "Casino Royale",
-   "The Revenant",
-   "Heat",
-   "Mad Max: Fury Road",
-   "First Blood",
-   "John Wick",
-   "Fall",
-   "Sicario",
-   "Green Room",
-   "Drive",
-   "The Town",
-   "The Man from U.N.C.L.E.",
-   "No Country for Old Men"
   ]
  ],
  "mood-up": [
+  [
+   "King Richard",
+   "Chef",
+   "The Boys in the Boat",
+   "The Pursuit of Happyness",
+   "Step Up",
+   "The Secret Life of Walter Mitty",
+   "Miracle",
+   "Julie & Julia",
+   "Kingpin",
+   "Queen of Katwe",
+   "The Founder",
+   "Searching for Sugar Man",
+   "Coach Carter",
+   "Mr. Turner",
+   "Pride"
+  ],
   [
    "Hidden Figures",
    "Simply Irresistible",
@@ -294,26 +315,26 @@
    "Waitress",
    "Air",
    "The Ramen Girl"
-  ],
-  [
-   "Cool Runnings",
-   "Pride",
-   "Good Will Hunting",
-   "Hunt for the Wilderpeople",
-   "Freedom Writers",
-   "The Karate Kid",
-   "Eddie the Eagle",
-   "Le Fabuleux Destin d'Amélie Poulain",
-   "The Way Way Back",
-   "Dangerous Minds",
-   "Captain Fantastic",
-   "Million Dollar Arm",
-   "Sing Street",
-   "Mr. Holland's Opus",
-   "Kung Fu Panda"
   ]
  ],
  "dark": [
+  [
+   "Tinker Tailor Soldier Spy",
+   "The Night Of",
+   "The Falcon and the Snowman",
+   "In the Name of the Father",
+   "Escape from Alcatraz",
+   "Un prophète",
+   "Midnight Express",
+   "Papillon",
+   "No Way Out",
+   "Das Experiment",
+   "Brubaker",
+   "Felon",
+   "Le Bureau des légendes",
+   "The Debt",
+   "Shot Caller"
+  ],
   [
    "喋血雙雄",
    "Angst",
@@ -347,26 +368,26 @@
    "A Simple Plan",
    "One Eight Seven",
    "Murder in the First"
-  ],
-  [
-   "Margin Call",
-   "Klute",
-   "Marathon Man",
-   "Le Cercle rouge",
-   "Winter's Bone",
-   "Falling Down",
-   "The Dry",
-   "Dead Man's Shoes",
-   "The Drop",
-   "Croupier",
-   "Blood Simple",
-   "Before the Devil Knows You're Dead",
-   "Bronson",
-   "Insomnia",
-   "Requiem for a Dream"
   ]
  ],
  "date-night": [
+  [
+   "Brooklyn",
+   "While You Were Sleeping",
+   "Moonstruck",
+   "Flipped",
+   "You've Got Mail",
+   "Letters to Juliet",
+   "Much Ado About Nothing",
+   "Broadcast News",
+   "Emma.",
+   "Overboard",
+   "The Big Sick",
+   "Sense and Sensibility",
+   "Gregory's Girl",
+   "Chocolat",
+   "Big Fish"
+  ],
   [
    "Out of Africa",
    "Mr. & Mrs. Smith",
@@ -400,26 +421,26 @@
    "Sixteen Candles",
    "August Rush",
    "High School Musical"
-  ],
-  [
-   "How to Lose a Guy in 10 Days",
-   "Working Girl",
-   "The Lake House",
-   "Overboard",
-   "The Proposal",
-   "Notting Hill",
-   "Life As We Know It",
-   "Game Night",
-   "About Time",
-   "Something's Gotta Give",
-   "Defending Your Life",
-   "The Intern",
-   "Les Émotifs anonymes",
-   "Leap Year",
-   "Four Weddings and a Funeral"
   ]
  ],
  "nostalgia": [
+  [
+   "Blade Runner",
+   "Four Weddings and a Funeral",
+   "Tron",
+   "Dirty Rotten Scoundrels",
+   "Mrs. Doubtfire",
+   "My Cousin Vinny",
+   "Enemy Mine",
+   "Dark City",
+   "Ferris Bueller's Day Off",
+   "Broadcast News",
+   "Working Girl",
+   "Eternal Sunshine of the Spotless Mind",
+   "When Harry Met Sally...",
+   "Contact",
+   "Bottle Rocket"
+  ],
   [
    "Better Off Dead...",
    "Withnail & I",
@@ -453,26 +474,26 @@
    "White Men Can't Jump",
    "Fright Night",
    "Cool Runnings"
-  ],
-  [
-   "The Nightmare Before Christmas",
-   "The Fox and the Hound",
-   "Homeward Bound: The Incredible Journey",
-   "Oliver & Company",
-   "The Secret of Kells",
-   "James and the Giant Peach",
-   "Corpse Bride",
-   "Bambi II",
-   "The Last Unicorn",
-   "Die unendliche Geschichte",
-   "The Great Mouse Detective",
-   "Brother Bear",
-   "Hook",
-   "Monster House",
-   "Short Circuit"
   ]
  ],
  "background": [
+  [
+   "48 Hrs.",
+   "Tango & Cash",
+   "Psych",
+   "Cougar Town",
+   "Monk",
+   "Blue Streak",
+   "The Goonies",
+   "Modern Family",
+   "The Naked Gun: From the Files of Police Squad!",
+   "Bad Boys",
+   "Pushing Daisies",
+   "Bones",
+   "Coming to America",
+   "Demolition Man",
+   "Tommy Boy"
+  ],
   [
    "The Pink Panther Strikes Again",
    "Big Trouble in Little China",
@@ -506,26 +527,26 @@
    "Men in Black",
    "Sneakers",
    "48 Hrs."
-  ],
-  [
-   "Archer",
-   "QI",
-   "Taskmaster",
-   "Red Dwarf",
-   "Brickleberry",
-   "Space Ghost Coast to Coast",
-   "Sing",
-   "Nanny McPhee",
-   "The Brokenwood Mysteries",
-   "Father Brown",
-   "Solar Opposites",
-   "My Life Is Murder",
-   "Death in Paradise",
-   "Midsomer Murders",
-   "리틀 포레스트"
   ]
  ],
  "thrill-nerves": [
+  [
+   "Alien",
+   "Aliens",
+   "Funny Games",
+   "The Fly",
+   "The Thing",
+   "Hellraiser",
+   "Pitch Black",
+   "Dog Soldiers",
+   "An American Werewolf in London",
+   "Panic Room",
+   "Hush",
+   "Don't Breathe",
+   "À l'intérieur",
+   "Pandorum",
+   "Better Watch Out"
+  ],
   [
    "Le locataire",
    "In the Mouth of Madness",
@@ -559,26 +580,26 @@
    "1408",
    "Identity",
    "The Terror"
-  ],
-  [
-   "The Strangers",
-   "The Witch",
-   "Straw Dogs",
-   "The Wicker Man",
-   "Vacancy",
-   "Revenge",
-   "The Collector",
-   "Becky",
-   "The Lords of Salem",
-   "Hard Candy",
-   "See for Me",
-   "The Endless",
-   "The Hallow",
-   "The Ruins",
-   "The Taking of Deborah Logan"
   ]
  ],
  "epic": [
+  [
+   "Game of Thrones",
+   "Titanic",
+   "Avatar",
+   "The Abyss",
+   "Die unendliche Geschichte",
+   "The Hobbit: An Unexpected Journey",
+   "The Impossible",
+   "Cloud Atlas",
+   "Braveheart",
+   "Stardust",
+   "The Last of the Mohicans",
+   "The Towering Inferno",
+   "The Witcher",
+   "El laberinto del fauno",
+   "His Dark Materials"
+  ],
   [
    "The Terror",
    "Silence",
@@ -612,26 +633,26 @@
    "Willow",
    "The Man in the Iron Mask",
    "Excalibur"
-  ],
-  [
-   "乱",
-   "Gandhi",
-   "英雄",
-   "Macbeth",
-   "Cold Mountain",
-   "War Horse",
-   "Elizabeth",
-   "Black Hawk Down",
-   "Che: Part Two",
-   "Cyrano de Bergerac",
-   "Dances with Wolves",
-   "Patton",
-   "The Last Samurai",
-   "The King's Speech",
-   "Saving Private Ryan"
   ]
  ],
  "laugh": [
+  [
+   "Office Christmas Party",
+   "Animal House",
+   "National Lampoon's Christmas Vacation",
+   "The Hot Rock",
+   "A New Leaf",
+   "Jingle All the Way",
+   "Bachelor Party",
+   "Bad Santa",
+   "Old School",
+   "A Very Harold & Kumar Christmas",
+   "The Night Before",
+   "Big Trouble in Little China",
+   "Hudson Hawk",
+   "Mixed Nuts",
+   "A Madea Christmas"
+  ],
   [
    "Quick Change",
    "Office Space",
@@ -665,23 +686,6 @@
    "The Wedding Ringer",
    "While You Were Sleeping",
    "Made of Honor"
-  ],
-  [
-   "Half Baked",
-   "Grandma's Boy",
-   "Dude, Where's My Car?",
-   "Fast Times at Ridgemont High",
-   "Bio-Dome",
-   "Project X",
-   "Weird Science",
-   "Risky Business",
-   "Never Been Kissed",
-   "Not Another Teen Movie",
-   "Detroit Rock City",
-   "Clueless",
-   "Son in Law",
-   "License to Drive",
-   "Kingpin"
   ]
  ],
  "slow-beauty": [
@@ -704,6 +708,23 @@
   ]
  ],
  "family": [
+  [
+   "How to Train Your Dragon",
+   "Luca",
+   "Klaus",
+   "Encanto",
+   "Inside Out",
+   "Mary Poppins Returns",
+   "WALL·E",
+   "Fantastic Mr. Fox",
+   "The Incredibles",
+   "Onward",
+   "Cloudy with a Chance of Meatballs",
+   "Meet the Robinsons",
+   "Abominable",
+   "Toy Story",
+   "Wonder"
+  ],
   [
    "A Close Shave",
    "The Star",
@@ -737,26 +758,26 @@
    "Robots",
    "The Great Mouse Detective",
    "Hercules"
-  ],
-  [
-   "Coco",
-   "Moana",
-   "Paddington 2",
-   "Stardust",
-   "Raya and the Last Dragon",
-   "Shrek",
-   "Hugo",
-   "The Boxtrolls",
-   "Megamind",
-   "Turbo",
-   "The Secret Life of Pets",
-   "Despicable Me",
-   "Finding Dory",
-   "The Lego Movie",
-   "Brave"
   ]
  ],
  "worlds": [
+  [
+   "Dune",
+   "Avatar",
+   "Sunshine",
+   "Star Trek: The Next Generation",
+   "Moon",
+   "The Expanse",
+   "Interstellar",
+   "Foundation",
+   "승리호",
+   "Total Recall",
+   "2010",
+   "Galaxy Quest",
+   "Titan A.E.",
+   "Ascension",
+   "Passengers"
+  ],
   [
    "Blade Runner 2049",
    "Arrival",
@@ -790,26 +811,26 @@
    "Stranger Than Fiction",
    "Fantastic Beasts and Where to Find Them",
    "The Old Guard"
-  ],
-  [
-   "Spider-Man: Into the Spider-Verse",
-   "Constantine",
-   "X-Men: First Class",
-   "American Gods",
-   "Black Panther",
-   "La Cité des enfants perdus",
-   "Misfits",
-   "A Monster Calls",
-   "The Northman",
-   "Underworld",
-   "Guardians of the Galaxy",
-   "The Umbrella Academy",
-   "Midnight in Paris",
-   "Chronicle",
-   "The Magicians"
   ]
  ],
  "detective": [
+  [
+   "Contratiempo",
+   "Knives Out",
+   "An Inspector Calls",
+   "Gosford Park",
+   "내가 살인범이다",
+   "El cuerpo",
+   "Castle",
+   "Psych",
+   "Midnight Run",
+   "Sneakers",
+   "Murder, She Wrote",
+   "Moonlighting",
+   "Fletch",
+   "The Kid Detective",
+   "Miss Marple: The Body in the Library"
+  ],
   [
    "狄仁傑之通天帝國",
    "Moonlighting",
@@ -843,23 +864,6 @@
    "The Kid Detective",
    "Magnum, P.I.",
    "The Name of the Rose"
-  ],
-  [
-   "Brick",
-   "The Nice Guys",
-   "Farewell, My Lovely",
-   "Veronica Mars",
-   "Broadchurch",
-   "Kiss Kiss Bang Bang",
-   "Inherent Vice",
-   "El secreto de sus ojos",
-   "The Missing",
-   "Red Road",
-   "Insomnia",
-   "The Dry",
-   "Balthazar",
-   "Zodiac",
-   "Winter's Bone"
   ]
  ]
 }
