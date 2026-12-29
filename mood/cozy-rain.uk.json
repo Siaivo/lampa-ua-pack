@@ -3,55 +3,39 @@
   "icon": "<svg viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"104\" y=\"176\" width=\"216\" height=\"208\" rx=\"28\" fill=\"currentColor\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"28\" d=\"M320 224h28a52 52 0 0 1 0 104h-28\"/><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"20\" stroke-linecap=\"round\" d=\"M168 92c-18 22 18 40 0 60M248 92c-18 22 18 40 0 60\"/></svg>",
   "title": "Затишок",
   "lang": "uk",
-  "updated_at": "2026-12-28T02:04:48Z",
+  "updated_at": "2026-12-29T04:12:15Z",
   "items": [
     {
-      "id": 9687,
+      "id": 404,
       "media_type": "movie",
-      "title": "Тримай язика за зубами",
-      "original_title": "Keeping Mum",
-      "overview": "Чого може очікувати від бога звичайний англійський вікарій після багатьох років відданої служби? Мабуть, добробуту у власній сім'ї, щоб там панувало щастя і взаєморозуміння. Але, на жаль, як і більшість сімей, сім'я священника має купу проблем. Про більшість із яких сам священник навіть не підозрює. Та, зрештою, Бог змилувався над ним і благословив його сім'ю новою домогосподаркою. Та чи не сталося, випадково, прикрого непорозуміння, адже виявляється, що домогосподарка аж ніяк не та, за кого себе видає.",
-      "poster_path": "/hjEPAoYfvchOQsrHv9v6DryVo99.jpg",
-      "backdrop_path": "/wVsGQt9s7djp7cDhjRbCPIj7nEV.jpg",
+      "title": "Проста історія",
+      "original_title": "The Straight Story",
+      "overview": "Елвін Стрейт, старий, що пройшов Другу Світову Війну, живе в Айові разом з дочкою Розою. Одного разу він дізнається, що у його рідного брата Лайла, що живе за 317 миль у Вісконсині, трапився інсульт. Намагаючись забути про давню ворожнечу, Елвін хоче навідати до нього. Однак через поганий зір Елвін не має водійських прав, а автобуси не ходять до місця проживання брата. Тому він вирушає в дорогу на старій газонокосарці 1966 року, купленій перед поїздкою...",
+      "poster_path": "/fgV0xzb2maGImL2SCSjZmFZobg3.jpg",
+      "backdrop_path": "/1S81PpyGwS8eVx4W75uSKzMw4B0.jpg",
       "genre_ids": [
-        35
+        18
       ],
-      "vote_average": 6.692,
-      "vote_count": 663,
-      "release_date": "2005-12-02"
+      "vote_average": 7.739,
+      "vote_count": 1957,
+      "release_date": "1999-10-15"
     },
     {
-      "id": 559713,
+      "id": 531,
       "media_type": "movie",
-      "title": "Друзі рибалки",
-      "original_title": "Fisherman's Friends",
-      "overview": "Денні — злегка пошарпаний солодким життям музичний продюсер з Лондона — відправляється на вихідні в Корнуолл, прихопивши з собою за компанію колег-піарників. Він жартує, що не проти укласти контракт з місцевим аматорським хором: і на дозвіллі, і за роботою суворі рибалки люблять поспівати. Але Джим не представляє, до чого призведе розіграш довірливих колег: сільські мешканці опиняться справжніми самородками, а сам Джим закохається в дочку одного з них.",
-      "poster_path": "/wst1gKloyAL9usrFL0vgmiYY66E.jpg",
-      "backdrop_path": "/xxjFyF0onOaH1MvTrOsuA47v74R.jpg",
+      "title": "Воллес і Громіт: Небезпечні штани",
+      "original_title": "The Wrong Trousers",
+      "overview": "Злодій-пінгвін знімає кімнату в будинку Воллеса. Щоб здійснити пограбування, пінгвін вирішив поцупити технічні штани, винайдені Воллесом, але Громіт стає на шляху у грабіжника.",
+      "poster_path": "/xAPh7fIOUMS9KaCGqWr6hWgTnaP.jpg",
+      "backdrop_path": "/9AbessEz2YKjmPtYKATDeYRW3Px.jpg",
       "genre_ids": [
+        16,
         35,
-        18,
-        10402
+        10751
       ],
-      "vote_average": 6.755,
-      "vote_count": 206,
-      "release_date": "2019-03-15"
-    },
-    {
-      "id": 16409,
-      "media_type": "movie",
-      "title": "Останній шанс Гарві",
-      "original_title": "Last Chance Harvey",
-      "overview": "Гарві Шайн живе в Нью-Йорку, заробляючи на життя розробкою рекламних джинглів. Але одного разу його розміреному і нудному життю приходить кінець... Прилетівши до Лондона на весілля своєї дочки, Гарві несподівано дізнається, що до вівтаря її поведе не він, а вітчим, чоловік колишньої дружини. Засмучений і скривджений, Гарві покидає захід, але запізнюється на свій літак до Нью-Йорка. У барі аеропорту він зустрічає чарівну жінку Кейт. Це останній шанс Гарві ...",
-      "poster_path": "/rmGjPshAOab9X8LuOG4cc6KBnlR.jpg",
-      "backdrop_path": "/7RZTIpPZMK9pZhkFCFZNJMn3AIb.jpg",
-      "genre_ids": [
-        18,
-        10749
-      ],
-      "vote_average": 6.307,
-      "vote_count": 326,
-      "release_date": "2008-12-25"
+      "vote_average": 7.845,
+      "vote_count": 1251,
+      "release_date": "1993-12-17"
     },
     {
       "id": 754609,
@@ -69,159 +53,6 @@
       "vote_average": 7.27,
       "vote_count": 547,
       "release_date": "2022-07-15"
-    },
-    {
-      "id": 497582,
-      "media_type": "movie",
-      "title": "Енола Холмс",
-      "original_title": "Enola Holmes",
-      "overview": "У пошуках зниклої матері смілива дівчина Енола Голмс застосовує свої детективні навички, щоб перехитрити старшого брата Шерлока і допомогти лорду-втікачеві.",
-      "poster_path": "/y4vcxg0PkXPCC8NmQsyKYHSKcQi.jpg",
-      "backdrop_path": "/kMe4TKMDNXTKptQPAdOF0oZHq3V.jpg",
-      "genre_ids": [
-        12,
-        9648,
-        80
-      ],
-      "vote_average": 7.19,
-      "vote_count": 7027,
-      "release_date": "2020-09-22"
-    },
-    {
-      "id": 49522,
-      "media_type": "movie",
-      "title": "З Різдвом!",
-      "original_title": "Nativity!",
-      "overview": "Пол Маденс - шкільний учитель і, в минулому, невдалий актор театру. Він невдаха і вічно незадоволений життям чоловік. У такому асорті характеристик важко знайти потрібну якість для вдалої постановки шкільного різдвяного спектаклю, в якому йому відвели роль режисера. А тут ще й «стара» любов спливла нізвідки. Кому захочеться вдарити обличчям у бруд на очах у всіх?!",
-      "poster_path": "/2APY35DdgOmQIJlVpnjI7Kanjyb.jpg",
-      "backdrop_path": "/sUhsqltHTgcKQ5z8dx61ECbCfJW.jpg",
-      "genre_ids": [
-        35,
-        10751
-      ],
-      "vote_average": 6.378,
-      "vote_count": 245,
-      "release_date": "2009-11-27"
-    },
-    {
-      "id": 622855,
-      "media_type": "movie",
-      "title": "Містер Джанґл і різдвяна подорож",
-      "original_title": "Jingle Jangle: A Christmas Journey",
-      "overview": "Вірний учень його зрадив. Через багато років у житті колись радісного майстра іграшок з’являється допитлива онука, а разом з нею — і нова надія.",
-      "poster_path": "/fr8gpybKBuKAL2yBuODUTJvP8X5.jpg",
-      "backdrop_path": "/6C7ZGYeR8QpT3X6C2RFEu6yiSKK.jpg",
-      "genre_ids": [
-        10751,
-        14,
-        10402
-      ],
-      "vote_average": 6.484,
-      "vote_count": 603,
-      "release_date": "2020-11-06"
-    },
-    {
-      "id": 527435,
-      "media_type": "movie",
-      "title": "Різдвяні хроніки",
-      "original_title": "The Christmas Chronicles",
-      "overview": "Тедді та Кейт Пріс хочуть довести існування Санта-Клауса. Замість милого дідуся діти знаходять гострого на язик та харизматичного господаря Різдва. Разом із Сантою вони відправляються у чарівну подорож та намагаються врятувати улюблене свято.",
-      "poster_path": "/xC3ESdmA2cPdAWTwBotHvZdeDgK.jpg",
-      "backdrop_path": "/zQVsXIPXU040BnFtBmzoOfYGcDu.jpg",
-      "genre_ids": [
-        35,
-        12,
-        10751,
-        14
-      ],
-      "vote_average": 7.149,
-      "vote_count": 2527,
-      "release_date": "2018-11-22"
-    },
-    {
-      "id": 245685,
-      "media_type": "movie",
-      "title": "Листоноша Пет",
-      "original_title": "Postman Pat: The Movie",
-      "overview": "Скільки потрібно листонош щоб врятувати світ? Достатньо одного, якщо в нього напарник цікавий кіт, готовий до будь-яких пригод.",
-      "poster_path": "/718nsLt48Pk6fvHG2huwKS9o2cn.jpg",
-      "backdrop_path": "/gHFkjsInQGhYkdvm9YUJveaDzzn.jpg",
-      "genre_ids": [
-        16,
-        35,
-        10751
-      ],
-      "vote_average": 5.088,
-      "vote_count": 57,
-      "release_date": "2014-05-23"
-    },
-    {
-      "id": 185025,
-      "media_type": "movie",
-      "title": "Сніговик і Сніговий пес",
-      "original_title": "The Snowman and the Snowdog",
-      "overview": "Мультфільм «Сніговик і Сніговий пес» створений у стилістиці і є продовженням класичного мультфільму «Сніговик», створеного у 1982 році за однойменною книгою Реймонда Бріґса. Новий фільм, як і його відомий попередник, був намальований від руки без застосування комп’ютерної графіки і розповідає ще одну чарівну різдвяну історію за участю давніх і нових героїв.",
-      "poster_path": "/bwQyPZKkr14UWwXTSkSA3XiuKif.jpg",
-      "backdrop_path": "/csvj6e7iJhB4pj39n9wWJ6SRJe5.jpg",
-      "genre_ids": [
-        16,
-        10751,
-        14,
-        10770
-      ],
-      "vote_average": 6.815,
-      "vote_count": 92,
-      "release_date": "2012-12-24"
-    },
-    {
-      "id": 51052,
-      "media_type": "movie",
-      "title": "Місія «Різдвяний порятунок»",
-      "original_title": "Arthur Christmas",
-      "overview": "На суперсекретному заводі, що виготовляє іграшки, Санта-Клаус доручає синові Артуру виконати дуже важливу різдвяну місію.",
-      "poster_path": "/sj6brRZmWFGhUN5YMKQCAlIIT0T.jpg",
-      "backdrop_path": "/hwtYE4Gs0IsBnrJ0nTZItOXlz19.jpg",
-      "genre_ids": [
-        18,
-        16,
-        10751,
-        35
-      ],
-      "vote_average": 6.794,
-      "vote_count": 1750,
-      "release_date": "2011-11-10"
-    },
-    {
-      "id": 531,
-      "media_type": "movie",
-      "title": "Воллес і Громіт: Небезпечні штани",
-      "original_title": "The Wrong Trousers",
-      "overview": "Злодій-пінгвін знімає кімнату в будинку Воллеса. Щоб здійснити пограбування, пінгвін вирішив поцупити технічні штани, винайдені Воллесом, але Громіт стає на шляху у грабіжника.",
-      "poster_path": "/xAPh7fIOUMS9KaCGqWr6hWgTnaP.jpg",
-      "backdrop_path": "/9AbessEz2YKjmPtYKATDeYRW3Px.jpg",
-      "genre_ids": [
-        16,
-        35,
-        10751
-      ],
-      "vote_average": 7.845,
-      "vote_count": 1250,
-      "release_date": "1993-12-17"
-    },
-    {
-      "id": 404,
-      "media_type": "movie",
-      "title": "Проста історія",
-      "original_title": "The Straight Story",
-      "overview": "Елвін Стрейт, старий, що пройшов Другу Світову Війну, живе в Айові разом з дочкою Розою. Одного разу він дізнається, що у його рідного брата Лайла, що живе за 317 миль у Вісконсині, трапився інсульт. Намагаючись забути про давню ворожнечу, Елвін хоче навідати до нього. Однак через поганий зір Елвін не має водійських прав, а автобуси не ходять до місця проживання брата. Тому він вирушає в дорогу на старій газонокосарці 1966 року, купленій перед поїздкою...",
-      "poster_path": "/fgV0xzb2maGImL2SCSjZmFZobg3.jpg",
-      "backdrop_path": "/1S81PpyGwS8eVx4W75uSKzMw4B0.jpg",
-      "genre_ids": [
-        18
-      ],
-      "vote_average": 7.739,
-      "vote_count": 1956,
-      "release_date": "1999-10-15"
     },
     {
       "id": 453191,
@@ -251,9 +82,61 @@
       "genre_ids": [
         99
       ],
-      "vote_average": 7.657,
-      "vote_count": 236,
+      "vote_average": 7.7,
+      "vote_count": 237,
       "release_date": "2000-07-07"
+    },
+    {
+      "id": 559713,
+      "media_type": "movie",
+      "title": "Друзі рибалки",
+      "original_title": "Fisherman's Friends",
+      "overview": "Денні — злегка пошарпаний солодким життям музичний продюсер з Лондона — відправляється на вихідні в Корнуолл, прихопивши з собою за компанію колег-піарників. Він жартує, що не проти укласти контракт з місцевим аматорським хором: і на дозвіллі, і за роботою суворі рибалки люблять поспівати. Але Джим не представляє, до чого призведе розіграш довірливих колег: сільські мешканці опиняться справжніми самородками, а сам Джим закохається в дочку одного з них.",
+      "poster_path": "/wst1gKloyAL9usrFL0vgmiYY66E.jpg",
+      "backdrop_path": "/xxjFyF0onOaH1MvTrOsuA47v74R.jpg",
+      "genre_ids": [
+        35,
+        18,
+        10402
+      ],
+      "vote_average": 6.755,
+      "vote_count": 206,
+      "release_date": "2019-03-15"
+    },
+    {
+      "id": 185025,
+      "media_type": "movie",
+      "title": "Сніговик і Сніговий пес",
+      "original_title": "The Snowman and the Snowdog",
+      "overview": "Мультфільм «Сніговик і Сніговий пес» створений у стилістиці і є продовженням класичного мультфільму «Сніговик», створеного у 1982 році за однойменною книгою Реймонда Бріґса. Новий фільм, як і його відомий попередник, був намальований від руки без застосування комп’ютерної графіки і розповідає ще одну чарівну різдвяну історію за участю давніх і нових героїв.",
+      "poster_path": "/bwQyPZKkr14UWwXTSkSA3XiuKif.jpg",
+      "backdrop_path": "/csvj6e7iJhB4pj39n9wWJ6SRJe5.jpg",
+      "genre_ids": [
+        16,
+        10751,
+        14,
+        10770
+      ],
+      "vote_average": 6.828,
+      "vote_count": 93,
+      "release_date": "2012-12-24"
+    },
+    {
+      "id": 245685,
+      "media_type": "movie",
+      "title": "Листоноша Пет",
+      "original_title": "Postman Pat: The Movie",
+      "overview": "Скільки потрібно листонош щоб врятувати світ? Достатньо одного, якщо в нього напарник цікавий кіт, готовий до будь-яких пригод.",
+      "poster_path": "/718nsLt48Pk6fvHG2huwKS9o2cn.jpg",
+      "backdrop_path": "/gHFkjsInQGhYkdvm9YUJveaDzzn.jpg",
+      "genre_ids": [
+        16,
+        35,
+        10751
+      ],
+      "vote_average": 5.088,
+      "vote_count": 57,
+      "release_date": "2014-05-23"
     }
   ]
 }
