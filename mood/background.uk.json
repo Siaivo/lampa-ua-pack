@@ -3,184 +3,233 @@
   "icon": "<svg viewBox=\"0 0 512 512\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"32\" d=\"M104 288v-24a152 152 0 0 1 304 0v24\"/><rect x=\"80\" y=\"280\" width=\"72\" height=\"128\" rx=\"28\" fill=\"currentColor\"/><rect x=\"360\" y=\"280\" width=\"72\" height=\"128\" rx=\"28\" fill=\"currentColor\"/></svg>",
   "title": "Фоном",
   "lang": "uk",
-  "updated_at": "2026-12-30T02:37:44Z",
+  "updated_at": "2026-12-31T02:17:20Z",
   "items": [
     {
-      "id": 2122,
+      "id": 32726,
       "media_type": "tv",
-      "title": "Король гори",
-      "original_title": "King of the Hill",
-      "overview": "Байки з життя окремого людського виду — «техасця звичайного». Представники: Хенк Хілл — тупий обиватель і глава сімейства, його дружина Пегі (вчителька), син Боббі (товстун, що саме вступає в період статевого дозрівання), і наша улюблена героїня — племінниця Луан, що постійно розкидає де попало свою нижню білизну.",
-      "poster_path": "/lvf0q6kX0NCjFp7VxEuC6ArBa42.jpg",
-      "backdrop_path": "/4CSdS9p0AhLhxCo1hGuQINiE2Sa.jpg",
+      "title": "Бургерна Боба",
+      "original_title": "Bob's Burgers",
+      "overview": "Закусочна Боба - це американський анімаційний телевізійний ситком створений Лореном Бочардом для телекомпанії Fox. Це шоу, відповідно до реклами сайту Fox, про людину, яка готує гамбургери, і його родину. Незважаючи на паршиве місце розташування його забігайлівки, а іноді і паскудного сервісу, Боб і його химерна сім'я впевнені в успіху. Шоу зосереджується на сім'ї, яка працює в гамбургер-ресторані. При цьому з ними відбуваються різні цікаві ситуації.",
+      "poster_path": "/cJb7fnCMAdtitfz5mvQMGGjxiry.jpg",
+      "backdrop_path": "/rUABoTPO0OLq2wlHiFWezxpV6fo.jpg",
       "genre_ids": [
         16,
         35
       ],
-      "vote_average": 7.423,
-      "vote_count": 736,
-      "release_date": "1997-01-12"
+      "vote_average": 7.844,
+      "vote_count": 1190,
+      "release_date": "2011-01-09"
     },
     {
-      "id": 77791,
+      "id": 10283,
       "media_type": "tv",
-      "title": "Ось як треба!",
-      "original_title": "Nailed It!",
-      "overview": "Пекарі-аматори з жахливою кулінарною репутацією намагаються відтворити їстівні шедеври й виграти 10 000 доларів у конкурсі, що часто нагадує кондитерське побоїще.",
-      "poster_path": "/3wLAkbQu2Ld1rjiEeFvHnqmO5zN.jpg",
-      "backdrop_path": "/vxa8VrOpHgIBxXIVHmhe6SoEjVn.jpg",
+      "title": "Арчер",
+      "original_title": "Archer",
+      "overview": "Гострий на язик супершпигун Стерлінґ Арчер і його недоладна команда таємних агентів вважають небезпечні місії приводом влаштовувати гармидер по всьому світу.",
+      "poster_path": "/dx3qMMhr9i350wGhHWt1Hm7Y8fw.jpg",
+      "backdrop_path": "/c4dymvMQT45P1j9RnscRyeyyqSg.jpg",
       "genre_ids": [
-        10764
-      ],
-      "vote_average": 7.099,
-      "vote_count": 81,
-      "release_date": "2018-03-09"
-    },
-    {
-      "id": 456,
-      "media_type": "tv",
-      "title": "Сімпсони",
-      "original_title": "The Simpsons",
-      "overview": "Американський анімаційний серіал, створений Меттом Ґрейнінґом для компанії Fox. Мультсеріал — сатирична пародія на стиль життя середнього класу США, втілена в сім'ї Сімпсонів, яка складається з Гомера, Мардж, Барта, Ліси та Меґґі. Більшість подій відбуваються у вигаданому містечку Спрингфілді. Шоу висміює численні аспекти життя людей, американську культуру, суспільство, навіть американське телебачення.",
-      "poster_path": "/aNFV1eTckRkyGyCsXkWiEOSeM8X.jpg",
-      "backdrop_path": "/8HHJUncPJ30rmYAuSRYjHpz2B3R.jpg",
-      "genre_ids": [
-        16,
-        35
-      ],
-      "vote_average": 8.03,
-      "vote_count": 11296,
-      "release_date": "1989-12-17"
-    },
-    {
-      "id": 615,
-      "media_type": "tv",
-      "title": "Футурама",
-      "original_title": "Futurama",
-      "overview": "Серіал розпочинається з того, що розвізник піци з Нью-Йорка Філіп Джей Фрай випадково був заморожений у кріогенній камері 31 грудня 1999 року і розморожений тисячу років потому, в місті Новий Нью-Йорк. Фрай намагається уникнути примусового призначення на роботу посильним, і це закінчується його влаштуванням на роботу (все ж таки посильним) у невелику компанію Міжпланетний експрес, яка займається міжгалактичними перевезеннями вантажів. Серіал демонструє пригоди Фрая і його колег під час доставки вантажів, а також у повсякденному житті.",
-      "poster_path": "/ihYhOg7t2cPYjFatEhhTXpbbulC.jpg",
-      "backdrop_path": "/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
-      "genre_ids": [
-        16,
         35,
-        10765
+        10759,
+        16
       ],
-      "vote_average": 8.358,
-      "vote_count": 4063,
-      "release_date": "1999-03-28"
+      "vote_average": 7.915,
+      "vote_count": 1569,
+      "release_date": "2009-09-17"
     },
     {
-      "id": 2131,
+      "id": 44169,
       "media_type": "tv",
-      "title": "Дарія",
-      "original_title": "Daria",
-      "overview": "Головною героїнею є дівчина із серіалу про Бівіса та Батхеда. Вона нітрохи не змінилася. Загадкова молодша сестра й далі потрапляє в різні історії, а батьки зациклені лише на своїй кар'єрі, чим змушують дочку постійно іронізувати й видавати дошкульні коментарі.",
-      "poster_path": "/A5raAorQCh3inGnfhD5V5FfmmlA.jpg",
-      "backdrop_path": "/AelRiewpDPxMiEALf8GtnHxle9b.jpg",
+      "title": "Бріклбері",
+      "original_title": "Brickleberry",
+      "overview": "Мультсеріал про групу лісників-роздовбаїв, що зіткнулися з закриттям національного парку. На допомогу рейнджерам приходить новенький, чия мета - перетворити й зберегти заповідник.",
+      "poster_path": "/glV4CZOfhrFroQERrj7vQ98nehI.jpg",
+      "backdrop_path": "/ulmOoXIsaTMAD9hMBoF9lXouy8v.jpg",
       "genre_ids": [
         35,
         16
       ],
-      "vote_average": 8.224,
-      "vote_count": 714,
-      "release_date": "1997-03-03"
+      "vote_average": 7.223,
+      "vote_count": 283,
+      "release_date": "2012-09-25"
     },
     {
-      "id": 2798,
+      "id": 74204,
       "media_type": "tv",
-      "title": "Шоу Космічного привида",
-      "original_title": "Space Ghost Coast to Coast",
-      "overview": "Колишній супергерой веде ток-шоу, запрошуючи різних відомих гостей для інтерв’ю. Під час ефіру виникають абсурдні та комедійні ситуації через дивну поведінку ведучого і його помічників. Кожен епізод — це низка хаотичних та несподіваних подій у форматі інтерв’ю, без чіткої сюжетної лінії",
-      "poster_path": "/pxoYF6XKKRE6jY0U4xaVVhneIh0.jpg",
-      "backdrop_path": "/okJecNEHxfxAkf36sfeWu0AJC7M.jpg",
+      "title": "Великий рот",
+      "original_title": "Big Mouth",
+      "overview": "Дива та жахи перехідного віку докорінно змінюють життя групи друзів у цій оригінальній комедії Ніка Кролла та Ендрю Ґолдберга, які товаришують не лише на екрані.",
+      "poster_path": "/jdKfL1R0KaTEciOP4vy3LtkJGha.jpg",
+      "backdrop_path": "/uM6WJodeCyTp7h7NhE4rgd0RbRZ.jpg",
       "genre_ids": [
-        16,
         35,
-        10767
+        16
       ],
-      "vote_average": 7.848,
-      "vote_count": 128,
-      "release_date": "1994-04-15"
+      "vote_average": 7.574,
+      "vote_count": 1308,
+      "release_date": "2017-09-29"
     },
     {
-      "id": 158646,
+      "id": 709,
       "media_type": "tv",
-      "title": "Торт чи ні?",
-      "original_title": "Is It Cake?",
-      "overview": "Створене за мотивами популярного мему захопливе змагання, у якому досвідчені кондитери створюють апетитні копії жіночих сумочок, швейних машин і не тільки.",
-      "poster_path": "/nDohKinqCX0EudNNstxYWI730jI.jpg",
-      "backdrop_path": "/rQv6AG7JAEpAJBniuxNACXhBZg8.jpg",
+      "title": "Робоцип",
+      "original_title": "Robot Chicken",
+      "overview": "Всі герої коміксів - Халк, Бетмен, Супермен, Жінка-Кішка й інші - живуть в одному будинку. Таке може придумати тільки збуджений курячий мозок... Так і вийшло. Божевільний професор взяв курча, замінив одне крило на сталеве, припаяв механічну ногу й вставив лазерне око. Одержаного кіборга посадив перед сотнею телеекранів... Мозок Робокурча рвет на частини! Ну, або нудить...",
+      "poster_path": "/x5O2W1JulF0TM16HEITgVNML3KS.jpg",
+      "backdrop_path": "/mofoDq8K1tvhSKE00NrlLkS7Mrg.jpg",
       "genre_ids": [
-        10764
+        35,
+        16
       ],
-      "vote_average": 6.851,
-      "vote_count": 67,
-      "release_date": "2022-03-18"
+      "vote_average": 7.597,
+      "vote_count": 617,
+      "release_date": "2005-02-20"
     },
     {
-      "id": 13943,
+      "id": 1434,
       "media_type": "tv",
-      "title": "Бівіс та Батгед",
-      "original_title": "Beavis and Butt-Head",
-      "overview": "Культовий анімаційний серіал про парочку друзів, абсолютних нехлюїв Бівіса та Батхеда, які, як ніби не можуть без цього, постійно потрапляють в смішні, курйозні, а часом і небезпечні для їх життя ситуації",
-      "poster_path": "/8BwmD9hMsfUHTAAsVephjJS8pIF.jpg",
-      "backdrop_path": "/88Va90aHKqJo15wWRhmxG4A3F99.jpg",
+      "title": "Сім'янин",
+      "original_title": "Family Guy",
+      "overview": "У центрі подій — Ґріффіни — неблагонадійна родина, що складається з батьків Пітера та Лоїс, їх дітей Меґ, Кріса та Стюї, та антропоморфного собаки Брайана. Сім'я часто потрапляє у різноманітні буденні халепи, при цьому серіал висміює явища американської культури, політики, та повсякдення.",
+      "poster_path": "/8n2a3XX5fOxYq6geOSLlNmNpoiM.jpg",
+      "backdrop_path": "/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg",
       "genre_ids": [
         16,
         35
       ],
-      "vote_average": 7.055,
-      "vote_count": 499,
-      "release_date": "1993-03-08"
+      "vote_average": 7.42,
+      "vote_count": 5297,
+      "release_date": "1999-01-31"
     },
     {
-      "id": 61511,
+      "id": 1433,
       "media_type": "tv",
-      "title": "Отець Браун",
-      "original_title": "Father Brown",
-      "overview": "Отець Браун - непримітного вигляду священик, який володіє влучним оком, здатним помічати найдрібніші хвилювання в душах людей, які приходять до нього за порадою і підтримкою.",
-      "poster_path": "/p7vhDIkPVySMBGsPnAQXIiC6OsB.jpg",
-      "backdrop_path": "/96v57BttdxvquxnVozkQUsGvawQ.jpg",
+      "title": "Американський тато! ",
+      "original_title": "American Dad!",
+      "overview": "«Американський тато!» Є яскравим представником сатиричного мультиплікаційного серіалу про життя американської родини. Сюжет розгортається навколо сім'ї Смітів, яка складається з чотирьох осіб, одного прибульця і розмовляючої «Золотої рибки». ",
+      "poster_path": "/66PXQsvS4duSBPirbmLWE9eUgNV.jpg",
+      "backdrop_path": "/iLhBqngZEjmIqVpnAFCsNtfEf3Z.jpg",
       "genre_ids": [
-        18,
-        80,
-        9648
-      ],
-      "vote_average": 7.7,
-      "vote_count": 150,
-      "release_date": "2013-01-14"
-    },
-    {
-      "id": 49009,
-      "media_type": "tv",
-      "title": "Ґолдберґи",
-      "original_title": "The Goldbergs",
-      "overview": "Події серіалу відбуваються в 80-их роках в американському містечку Дженкінтаун, штат Пенсильванія. У центрі сюжету сім'я Ґолдберґів та її глава Венді МакЛендон-Кові.",
-      "poster_path": "/zFwniK94jw5AWrVbzyT4WVpxr41.jpg",
-      "backdrop_path": "/vr2pasVUtMvpsWW8BhFBPbYiOl3.jpg",
-      "genre_ids": [
+        16,
         35
       ],
-      "vote_average": 7.419,
-      "vote_count": 390,
-      "release_date": "2013-09-24"
+      "vote_average": 7.0,
+      "vote_count": 2539,
+      "release_date": "2005-02-06"
     },
     {
-      "id": 61565,
+      "id": 63522,
       "media_type": "tv",
-      "title": "Таємниці Брокенвуда",
-      "original_title": "The Brokenwood Mysteries",
-      "overview": "Дотепний і талановитий детектив Майк Шепперд домігся видатних успіхів у кар’єрі й незабаром несподівано повертається в рідне містечко Брокенвуд. Він легко знаходить спільну мову з колегами та навіть підозрюваними. На новому місці в нього з’являється напарниця Крістін Сім, з якою чоловік розслідує найзаплутаніші злочини.",
-      "poster_path": "/pIkOWBISvuiUO3u1GcV90XkYkhI.jpg",
-      "backdrop_path": "/eUr4FdIkP2fgyrnH76Xb1OTxbwk.jpg",
+      "title": "«С» означає сім’я",
+      "original_title": "F is for Family",
+      "overview": "Поверніться разом із сім’єю Мерфі в 1970-ті роки, коли діти були самі собі хазяями, пиво текло рікою і ніщо не могло відірвати чоловіка від телевізора.",
+      "poster_path": "/3gkdyR58Hm0gMkItqvyNz7zSTWH.jpg",
+      "backdrop_path": "/bdntcURJ4dSr7zoLeyB6ZGrMynD.jpg",
       "genre_ids": [
-        9648,
-        18,
-        80
+        35,
+        16
       ],
-      "vote_average": 7.6,
-      "vote_count": 103,
-      "release_date": "2014-09-28"
+      "vote_average": 7.415,
+      "vote_count": 489,
+      "release_date": "2015-12-18"
+    },
+    {
+      "id": 81983,
+      "media_type": "tv",
+      "title": "Поліція Парадайз",
+      "original_title": "Paradise PD",
+      "overview": "Нетерплячий новобранець вливається в різношерстий колектив поліційного відділку, яким командує його батько. Вони байдикують, сваряться і розслідують справу про наркотики.",
+      "poster_path": "/ynwpe5e543tNj3XdpJcoPXoO5nN.jpg",
+      "backdrop_path": "/xq4CjUKiz5EPKeTiOsb7r1Q7kwN.jpg",
+      "genre_ids": [
+        35,
+        16
+      ],
+      "vote_average": 7.081,
+      "vote_count": 442,
+      "release_date": "2018-08-31"
+    },
+    {
+      "id": 32351,
+      "media_type": "tv",
+      "title": "Потворні американці",
+      "original_title": "Ugly Americans",
+      "overview": "Соціальний працівник Марк Ліллі допомагає новим громадянам, людям і «не зовсім», призвичаїтися до життя у Великому Яблуці. Та колеги йому не допомагають: демонічний бюрократ Твейн, чаклун-п’яничка Леонард Паверс, похмурий правоохоронець Френк Ґраймс і дівчина Марка Келлі.",
+      "poster_path": "/bjMrjjePaNVMbGVGkGY2tPikP7n.jpg",
+      "backdrop_path": "/auIUbmEfsYp1IrsKpP3a6x4QKti.jpg",
+      "genre_ids": [
+        16,
+        35
+      ],
+      "vote_average": 8.204,
+      "vote_count": 690,
+      "release_date": "2010-03-17"
+    },
+    {
+      "id": 251,
+      "media_type": "tv",
+      "title": "Aqua Teen Hunger Force",
+      "original_title": "Aqua Teen Hunger Force",
+      "overview": "Спроби розшифрувати назву серіалу швидше за введуть вас в оману, ніж наблизять до розуміння того, про що він. І взагалі, якщо вам доводиться ставити питання про те, що таке АТХФ, це серіал не для вас. Інші можуть просто, не ставлячи зайвих питань, насолоджуватися захоплюючими пригодами Фрая, Шейка і Тефтелі, які, як відомо, відриваються на повну",
+      "poster_path": "/jCWOkfMLsT2sGHadCkmR65MWtJu.jpg",
+      "backdrop_path": "/5QWdGKrPWJQ3WcafuYA2PXL6uQG.jpg",
+      "genre_ids": [
+        16,
+        35
+      ],
+      "vote_average": 7.539,
+      "vote_count": 284,
+      "release_date": "2000-12-30"
+    },
+    {
+      "id": 15632,
+      "media_type": "tv",
+      "title": "Шоу Клівленда",
+      "original_title": "The Cleveland Show",
+      "overview": "У афроамериканця Клівленда Брауна, давнього сусіда Пітера Гріффіна з мультсеріалу \"Гріффіни\", проблеми: дружина подала на розлучення, відібрала будинок і залишила йому сина. Клівленд вирішує виїхати з міста, щоб почати нове життя в Каліфорнії, - але по дорозі заїжджає в старий містечко, в якому колись виріс, знаходить свою шкільну любов і вирішує залишитися там назавжди.",
+      "poster_path": "/Qp4gvTc5Cp15VBdt77oXKQ54xF.jpg",
+      "backdrop_path": "/2CmVYL5aOebxlE4cUl5xU4kcgdc.jpg",
+      "genre_ids": [
+        35,
+        16
+      ],
+      "vote_average": 5.908,
+      "vote_count": 490,
+      "release_date": "2009-09-27"
+    },
+    {
+      "id": 97645,
+      "media_type": "tv",
+      "title": "Сонячні протилежності",
+      "original_title": "Solar Opposites",
+      "overview": "Ми побачимо історію чотирьох прибульців, які рятуються з власної планети, а місцем їхнього призначення стає Земля. Саме тут їм доведеться прилаштовуватися до незвичного життя, яке викликає у них безліч протиріч.",
+      "poster_path": "/twaNA8kzzVxTSc2X5Ce7gGQOYD8.jpg",
+      "backdrop_path": "/1cVt0Tm7erwYT5lyae9vUkPr4XY.jpg",
+      "genre_ids": [
+        35,
+        16,
+        10765
+      ],
+      "vote_average": 7.766,
+      "vote_count": 708,
+      "release_date": "2020-05-08"
+    },
+    {
+      "id": 65228,
+      "media_type": "tv",
+      "title": "Тварини.",
+      "original_title": "Animals.",
+      "overview": "Анімаційна комедія про пригноблених мешканців найменш придатного для життя куточка Землі: Нью-Йорка. Закохані щури, голуби, що сумніваються у своїй статі, старі блощиці в кризі середнього віку: їхні незграбні розмови, моральні дилеми й екзистенційні страждання напрочуд схожі на наші.",
+      "poster_path": "/blpkUdNxGvGqUp0oD1kfZDeGapq.jpg",
+      "backdrop_path": "/o5TcV0QU960Aedxc3aRqNQ7yMG6.jpg",
+      "genre_ids": [
+        16,
+        35
+      ],
+      "vote_average": 6.3,
+      "vote_count": 84,
+      "release_date": "2016-02-05"
     },
     {
       "id": 537,
@@ -199,59 +248,6 @@
       "vote_average": 8.014,
       "vote_count": 1021,
       "release_date": "1996-10-07"
-    },
-    {
-      "id": 91267,
-      "media_type": "tv",
-      "title": "Моє Життя - Вбивство",
-      "original_title": "My Life Is Murder",
-      "overview": "Після смерті чоловіка, Алекса - тямущий і не в міру прямолінійний детектив, покинула ряди австралійської поліції. Однак, час від часу, її друг і колишній колега, Кірнан, консультується у неї у справах, які не по зубах менш досвідченим детективам. І хоча Алекса вдає, що давно відійшла від справ, в глибині душі вона все ще любить таємниці і своє ремесло, якому присвятила все свідоме життя.",
-      "poster_path": "/2DO0hi1Rthl8v3KY6BRTw6LsTCA.jpg",
-      "backdrop_path": "/1wRNBYHomZa4mjzBDu57Eh1vS31.jpg",
-      "genre_ids": [
-        18,
-        80,
-        9648,
-        35
-      ],
-      "vote_average": 7.1,
-      "vote_count": 76,
-      "release_date": "2019-07-17"
-    },
-    {
-      "id": 2345,
-      "media_type": "tv",
-      "title": "Кім Всеможу",
-      "original_title": "Kim Possible",
-      "overview": "Пригоди старшокласниці Кім Всеможу, якій регулярно доводиться боротися зі злочинцями, та справлятися із щоденними підлітковими проблемами. Кім допомагає її незграбний найкращий друг Рон Стопбл, його улюбленець голий землекоп Руфус та 10-річний комп’ютерний геній Вейд. Разом вони відомі як «Команда Всеможу».",
-      "poster_path": "/qsDNX8DPwWydDn9oUIhe1WcTuUH.jpg",
-      "backdrop_path": "/olYeeEi5aa197P0s8ETXyriP9Ih.jpg",
-      "genre_ids": [
-        16,
-        10759,
-        35,
-        10762
-      ],
-      "vote_average": 7.501,
-      "vote_count": 602,
-      "release_date": "2002-06-07"
-    },
-    {
-      "id": 61457,
-      "media_type": "tv",
-      "title": "Ґранчестер",
-      "original_title": "Grantchester",
-      "overview": "Події серіалу розгортаються 1953 року в мальовничому селі Ґранчестер у Кембриджширі. Головний герой — Сідні Чемберс, харизматичний і чарівний вікарій, який починає власне розслідування, коли один із його парафіян помирає за підозрілих обставин.",
-      "poster_path": "/k8dP5vfjtGKYzCe1JyVxysil9WB.jpg",
-      "backdrop_path": "/gBdiLRV3OZLfpsLHTsYKzPMFe5q.jpg",
-      "genre_ids": [
-        80,
-        18,
-        9648
-      ],
-      "vote_average": 7.2,
-      "vote_count": 156,
-      "release_date": "2014-10-06"
     }
   ]
 }
